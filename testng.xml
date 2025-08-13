@@ -1,0 +1,7 @@
+<suite name="Cucumber API Test Suite">
+    <test name="Add New User API Test">
+        <classes>
+            <class name="com.api.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
